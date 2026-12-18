@@ -22,6 +22,7 @@ A bench machine that passes hockey pucks one at a time. Pucks are loaded into a 
 - [Files](#files)
 - [Design versions](#design-versions)
 - [What is not finished](#what-is-not-finished)
+- [License](#license)
 
 ## How it works
 
@@ -163,3 +164,12 @@ Then `draw_*.py` for drawings and DXF, and `py -3.12 ../make_node_assy.py <unit>
 - **Purchased parts** (bearing units, coupling, clutch): dimensions in the models are simplified. Check them against the supplier datasheets before manufacturing.
 
 Use at your own risk. The machine stores spring energy and throws a hard object: keep hands away from the disc, and do not stand in front of the exit.
+
+## License
+
+The mechanical design, drawings, models, scripts, pictures and videos in this repository are licensed under **[Creative Commons Attribution-NonCommercial-ShareAlike 4.0](LICENSE)** (CC BY-NC-SA 4.0).
+
+- You may copy, build, modify and share it, if you credit the author (**gridinwork**, with a link to this repository) and share your changes under the same license.
+- Commercial use, including selling the machine, its parts or the design files, is not allowed without the author's permission.
+
+The controller board is a separate project with its own license (Apache 2.0, derived from an open-source design): see [PWM_FOR_DC_Motor](https://github.com/gridinwork/PWM_FOR_DC_Motor).
