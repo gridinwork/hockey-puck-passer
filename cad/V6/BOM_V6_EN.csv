@@ -1,0 +1,91 @@
+﻿No.,Group,Component,Size / material,Qty,Assembly
+1,Purchased,Flanged bearing unit SKF FY 15 TF,"bore 15, flange 76x76",2,main shaft
+2,Purchased,Flanged bearing unit UCFL201-8,"bore 1/2"", 2-bolt",2,drive
+3,Purchased,Ball bearing 6004-2RS,20x42x12,1,sprocket Z30
+4,Purchased,Ball bearing 6900-2RS,10x22x6,2,tensioner
+5,Purchased,One-way clutch CSK20-PP,"20x47x14, 50 N·m",1,stopper
+6,Purchased,Gear motor F4D60 / 4GN100RT,"flange 80x80, shaft 12",1,drive
+7,Purchased,"Roller chain 06B-1, 56 links + connecting link",pitch 9.525,1,drive
+8,Purchased,"Extension spring D44.45 x 4.5, L0 145",k 4.1 N/mm,1,crank
+9,Purchased,Compression spring SS 1.2x10x35,,1,tensioner
+10,Purchased,Rod end SA12 T/K,M12 RH,1,crank
+11,Purchased,Clevis DIN 71752 G12x24,M12,2,"crank, frame"
+12,Purchased,"Levelling foot GN 343.4-80-M12, screw M12x35","base D80, NBR pad",4,base
+13,Purchased,Push button 22 mm,,3,panel
+14,Purchased,Emergency stop button 22 mm,,1,panel
+15,Purchased,Cable gland M20,,1,housing
+16,Purchased,Rubber pad for cam,,1,crank
+17,Fasteners,Socket cap screw ISO 4762 M12x35 8.8 + washer ISO 7089 12 + nut ISO 4032 M12,,1+1+1,crank
+18,Fasteners,Shoulder screw ISO 7379 12x25 M10,,2,"crank, frame"
+19,Fasteners,Nut ISO 10511 M10 / DIN 985 M10 + washer ISO 7089 10,,1+1+1,"crank, frame"
+20,Fasteners,Spacer 12.2x22x3.5,,4,clevises
+21,Fasteners,Stud DIN 976 M12x30 + nut DIN 439 M12,,1+1,frame
+22,Fasteners,Retaining ring DIN 471 10x1,,4,tensioner
+23,Fasteners,Shim washer DIN 988 10x14x0.5,,4,tensioner
+24,Fasteners,Shim washer DIN 988 10x16x1,,2,tensioner
+25,Fasteners,Shoulder screw ISO 7379 10x10 M8,,1,tensioner
+26,Fasteners,Socket cap screw ISO 4762 M6x40 + nut ISO 4032 M6 + nut DIN 439 M6 + washer ISO 7089 6,,1+1+1+1,tensioner
+27,Fasteners,Stud DIN 976 M5x14,,1,tensioner
+28,Fasteners,Socket cap screw ISO 4762 M6x16,,8,"tensioner, plate 34"
+29,Fasteners,Socket cap screw ISO 4762 M6x12,,4,gussets
+30,Fasteners,Socket cap screw ISO 4762 M6x10,,4,stopper housing
+31,Fasteners,Socket cap screw ISO 4762 M6x14,,4,motor
+32,Fasteners,Socket cap screw ISO 4762 M5x20,,4,crank
+33,Fasteners,Socket cap screw ISO 4762 M4x10,,2,crank
+34,Fasteners,Socket cap screw ISO 4762 M4x12,,2,cam
+35,Fasteners,Socket cap screw ISO 4762 M4x35,,4,hub stack
+36,Fasteners,Countersunk screw ISO 10642 M6x35 10.9,,1,crank
+37,Fasteners,Countersunk screw ISO 10642 M4x20 / M4x16,,2+3,disc
+38,Fasteners,Lock nut DIN 985 M4,,5,disc
+39,Fasteners,Retaining ring DIN 471 6x0.7,,2,pin
+40,Fasteners,Countersunk screw ISO 10642 M3x10 + nut ISO 4032 M3,,15+15,track
+41,Fasteners,Countersunk screw ISO 10642 M3x8,,4,track
+42,Fasteners,Socket cap screw ISO 4762 M10x30,,4,FY upper
+43,Fasteners,Countersunk screw ISO 10642 M10x35,,4,FY lower
+44,Fasteners,Socket cap screw ISO 4762 M10x45,,2,UCFL
+45,Fasteners,Nut ISO 4032 M10 + washer ISO 7089 10,,10+10,bearings
+46,Fasteners,Nut ISO 4032 M12,,8,feet
+47,Fasteners,Parallel key DIN 6885 A 4x4x22,,1,coupling
+48,Fasteners,"Parallel key 1/8""x1/8""x1/2""",,1,coupling
+49,Fasteners,"Parallel key 1/8""x1/8""x5/8""",,1,sprocket Z12
+50,Fasteners,Parallel key DIN 6885 6x6x12 and 3x3x12,,1+1,CSK20
+51,Fasteners,Set screw ISO 4029 M5x6,,4,"coupling, Z12"
+52,Fasteners,Button head screw ISO 7380 M4x10,,105,housing
+53,Fasteners,Rivet nut M4,,105,housing
+54,Fasteners,Socket cap screw ISO 4762 M6x12 + lock nut DIN 985 M6,,8+8,frame brackets
+55,Manufactured,Main shaft,"steel 45, D15/D20, L204.5",1,main shaft
+56,Manufactured,Drive shaft,"steel, D12.7, L113.4",1,drive
+57,Manufactured,Rigid sleeve coupling,"steel 45, D30x40",1,drive
+58,Manufactured,"Sprocket Z30 06B-1, welded",plate 5 + hub,1,main shaft
+59,Manufactured,"Sprocket Z12 06B-1, welded",plate 5 + hub,1,drive
+60,Manufactured,"Sprocket Z15 06B-1, welded",plate 5 + hub,1,tensioner
+61,Manufactured,Clutch housing,"steel 45, D84x16",1,stopper
+62,Manufactured,"Spacer sleeves 12T, 12x18x15",steel,1+1+1,"shafts, crank"
+63,Manufactured,Sprocket cam,steel 14x13.3,1,crank
+64,Manufactured,Welded crank (plate + hub),"plate 10, bar 35",1,crank
+65,Manufactured,Hub stack K1–K7,laser 3/5/10,1,disc
+66,Manufactured,Pin D6x33,steel 45,1,disc
+67,Manufactured,Disc,,1,disc
+68,Manufactured,"Track floor, track rim, channel walls",sheet 4/5,1,track
+69,Manufactured,Base plate + FY spacer,"sheet 3, 470x460; sheet 6",1,base
+70,Manufactured,Left wall,"sheet 3, H213.5",1,frame
+71,Manufactured,Rear wall,"sheet 3, H82.5",1,frame
+72,Manufactured,Front wall,"sheet 3, 72x213.5",1,frame
+73,Manufactured,Spring plate + 2 gussets,"sheet 8, 52x125",1,frame
+74,Manufactured,Deck plate,sheet 6,1,frame
+75,Manufactured,Motor plate,"sheet 6, 80x80",1,drive
+76,Manufactured,Motor bracket side plate,"sheet 6, 56x110",2,drive
+77,Manufactured,"Lever, lever support, spring stop, tensioner axle, lever axle",steel,1,tensioner
+78,Magazine,"Stainless rod D8, rounded ends",L391,4,magazine
+79,Magazine,"Wire ring D8, mean R43.5, welded",,3,magazine
+80,Magazine,Magazine stop flange,"steel 3, D130/D97",1,magazine
+81,Housing,"Post, tube 20x20x2",L226,4,housing frame
+82,Housing,Belt tube 20x20x2,L474 x4 + L464 x4,2,housing frame
+83,Housing,Mounting bracket 40x30x4,,4,housing frame
+84,Housing PETG,White wall corner panel (W1–W4),"262x257x150, white",4,3D print
+85,Housing PETG,Yellow base corner panel (Y1–Y4),"262x257x105, yellow",4,3D print
+86,Housing PETG,Blue lid corner (B1–B4),"265x275x18, blue",4,3D print
+87,Housing PETG,Centre button panel (B5),"300x290x3, blue",1,3D print
+88,Housing PETG,Motor cover (B6),"120x277x74, blue",1,3D print
+89,Housing PETG,Magazine socket with 4 slots (B7),"D156x9, blue",1,3D print
+90,Housing PETG,"Joint straps 40x3 (S1, S2)",,1,3D print

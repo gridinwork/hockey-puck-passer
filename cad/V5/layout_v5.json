@@ -1,0 +1,61 @@
+{
+ "base": [
+  -225,
+  225,
+  -215,
+  230
+ ],
+ "disc_R": 180,
+ "puck_D": 76.2,
+ "puck_H": 25.4,
+ "mag": [
+  85,
+  85
+ ],
+ "mag_rods_R": 41.5,
+ "drive": [
+  -164.4,
+  0.0
+ ],
+ "spring_D": 290.0,
+ "spring_dir_deg": 135.0,
+ "crank_r": [
+  30,
+  40,
+  50
+ ],
+ "motor_len": 235,
+ "motor_w": 80,
+ "motor_out_back": 40,
+ "elec": [
+  -215,
+  -60,
+  -210,
+  -95
+ ],
+ "z": {
+  "base_top": 4,
+  "disc": [
+   6,
+   44
+  ],
+  "motor_bot": 50,
+  "motor_face": 133,
+  "coupling": [
+   133,
+   190
+  ],
+  "plate_mid": 195,
+  "deck": 250,
+  "chain": 268,
+  "crank": 288,
+  "spring": 325,
+  "cover_top": 360,
+  "mag_top": 420
+ },
+ "exit_dir_deg": -90,
+ "anchor": [
+  -205.1,
+  205.1
+ ]
+}
